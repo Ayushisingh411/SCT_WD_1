@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus Studio - Premium, highly creative, custom landing page featuring Glassmorphism and Neumorphic design aesthetics. Built for high impact recruiters and startup portfolios.">
+    <title>Nexus Studio | Premium Creative Portfolio</title>
+    
+    <!-- Link to Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar at Top -->
+    <div class="scroll-progress-bar" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Fixed Interactive Background Blobs -->
+    <div class="bg-blobs-container" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Mouse follow glow container -->
+    <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+    <!-- Main Container -->
+    <div id="app">
+        <!-- Navbar Header -->
+        <header class="header" id="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <a href="#" class="logo" aria-label="Nexus Home">
+                    <span class="logo-icon">▲</span>
+                    <span class="logo-text">NEXUS</span>
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <nav class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+                        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="#portfolio" class="nav-link">Work</a></li>
+                        <li class="nav-item"><a href="#testimonials" class="nav-link">Reviews</a></li>
+                        <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Navbar Action CTA -->
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-secondary btn-nav-cta">Get in Touch</a>
+                    
+                    <!-- Hamburger Menu Trigger (Mobile) -->
+                    <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle menu" aria-controls="navMenu">
+                        <span class="hamburger-line line-1"></span>
+                        <span class="hamburger-line line-2"></span>
+                        <span class="hamburger-line line-3"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main section wrapper -->
+        <main>
+            <!-- SECTION 2: HERO -->
+            <section id="hero" class="hero-section">
+                <!-- Glowing background blob details inside section to contain them -->
+                <div class="hero-bg-blobs">
+                    <div class="hero-blob blob-cyan"></div>
+                    <div class="hero-blob blob-purple"></div>
+                </div>
+                
+                <div class="hero-container">
+                    <!-- Left: Hero Text Content -->
+                    <div class="hero-content">
+                        <div class="badge-hero">
+                            <span class="badge-dot"></span>
+                            Next-Gen Web Development
+                        </div>
+                        <h1 class="hero-title">
+                            Crafting Premium <br>
+                            <span class="glow-text">Digital Interfaces</span>
+                        </h1>
+                        <p class="hero-desc">
+                            We combine modern Glassmorphism with soft Neumorphism to design websites that feel elegant, premium, and unforgettable. Fully bespoke frontend development.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary">
+                                Launch Project
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="#portfolio" class="btn btn-secondary">Explore Work</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Floating UI Cards Graphic -->
+                    <div class="hero-graphic-wrapper">
+                        <div class="hero-graphic" id="heroGraphic">
+                            <!-- Main Floating Card with image -->
+                            <div class="floating-card card-main">
+                                <img src="assets/images/hero_card_img.png" alt="UI Dashboard Graphic" class="hero-ui-img">
+                                <div class="card-glass-overlay"></div>
+                            </div>
+                            <!-- Small overlay cards to create depth -->
+                            <div class="floating-card card-badge card-badge-1">
+                                <span class="badge-icon">⚡</span>
+                                <div>
+                                    <h4>Performance</h4>
+                                    <p>99.9% Core Web Vitals</p>
+                                </div>
+                            </div>
+                            <div class="floating-card card-badge card-badge-2">
+                                <span class="badge-icon">💎</span>
+                                <div>
+                                    <h4>Design Score</h4>
+                                    <p>10 / 10 Premium</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Scroll Down Indicator -->
+                <div class="scroll-indicator" aria-hidden="true">
+                    <a href="#features" class="scroll-indicator-mouse" aria-label="Scroll down">
+                        <span class="scroll-indicator-wheel"></span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- SECTION 3: FEATURES -->
+            <section id="features" class="features-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Core Capabilities</span>
+                    <h2 class="section-title">Designed for Distinction</h2>
+                </div>
+                
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card">
+                        <div class="feature-glow-bg"></div>
+                        <div class="feature-card-inner">
+                            <div class="feature-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#cyanGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path>
+                                    <path d="M12 8V16"></path>
+                                    <path d="M8 12H16"></path>
+                                </svg>
+                                <svg style="width:0;height:0;position:absolute;" aria-hidden="true">
+                                    <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00F2FE"></stop>
+                                        <stop offset="100%" stop-color="#4FACFE"></stop>
+                                    </linearGradient>
+                                </svg>
+                            </div>
+                            <h3 class="feature-card-title">Glassmorphic Aesthetics</h3>
+                            <p class="feature-card-desc">
+                                We combine translucency, backdrop blurs, and neon edge-glow styles to create interactive user interfaces with true optical depth.
+                            </p>
+                            <div class="feature-link">
+                                <span>Learn More</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card">
+                        <div class="feature-glow-bg"></div>
+                        <div class="feature-card-inner">
+                            <div class="feature-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#purpleGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                                    <line x1="7" y1="2" x2="7" y2="22"></line>
+                                    <line x1="17" y1="2" x2="17" y2="22"></line>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <line x1="2" y1="7" x2="22" y2="7"></line>
+                                    <line x1="2" y1="17" x2="22" y2="17"></line>
+                                </svg>
+                                <svg style="width:0;height:0;position:absolute;" aria-hidden="true">
+                                    <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#9B51E0"></stop>
+                                        <stop offset="100%" stop-color="#E0C3FC"></stop>
+                                    </linearGradient>
+                                </svg>
+                            </div>
+                            <h3 class="feature-card-title">Soft Neumorphism</h3>
+                            <p class="feature-card-desc">
+                                Gentle bevels, layered ambient drop shadows, and soft light source directions to produce organic-feeling, responsive UI elements.
+                            </p>
+                            <div class="feature-link">
+                                <span>Learn More</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card">
+                        <div class="feature-glow-bg"></div>
+                        <div class="feature-card-inner">
+                            <div class="feature-icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#primaryGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                    <path d="M2 17l10 5 10-5"></path>
+                                    <path d="M2 12l10 5 10-5"></path>
+                                </svg>
+                                <svg style="width:0;height:0;position:absolute;" aria-hidden="true">
+                                    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00F2FE"></stop>
+                                        <stop offset="50%" stop-color="#3B82F6"></stop>
+                                        <stop offset="100%" stop-color="#9B51E0"></stop>
+                                    </linearGradient>
+                                </svg>
+                            </div>
+                            <h3 class="feature-card-title">Core Web Optimization</h3>
+                            <p class="feature-card-desc">
+                                Hardware-accelerated CSS and decoupled JS event handling guarantee buttery-smooth 60FPS scroll performance and SEO friendly load speeds.
+                            </p>
+                            <div class="feature-link">
+                                <span>Learn More</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: SERVICES -->
+            <section id="services" class="services-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Our Specializations</span>
+                    <h2 class="section-title">Bespoke Digital Services</h2>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-card-glow"></div>
+                        <div class="service-card-inner">
+                            <div class="service-icon-box">
+                                <span class="service-icon">🎨</span>
+                            </div>
+                            <h3 class="service-title-text">Bespoke Design</h3>
+                            <p class="service-desc-text">
+                                Creating visually stunning UI designs utilizing modern glassmorphism, soft neumorphic elevation, and organic layout principles.
+                            </p>
+                            <!-- Hidden details revealed on hover -->
+                            <div class="service-details-reveal">
+                                <ul class="service-details-list">
+                                    <li>Interactive Wireframing</li>
+                                    <li>Visual Branding Assets</li>
+                                    <li>Hi-Fi Prototypes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Service Card 2 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-card-glow"></div>
+                        <div class="service-card-inner">
+                            <div class="service-icon-box">
+                                <span class="service-icon">💻</span>
+                            </div>
+                            <h3 class="service-title-text">Frontend Engineering</h3>
+                            <p class="service-desc-text">
+                                Developing blazing fast frontend web architectures with pixel-perfect responsive layouts, structured HTML/CSS, and highly optimized JS systems.
+                            </p>
+                            <!-- Hidden details revealed on hover -->
+                            <div class="service-details-reveal">
+                                <ul class="service-details-list">
+                                    <li>Responsive Web Apps</li>
+                                    <li>Core Web Vitals Boost</li>
+                                    <li>Accessibility Standards</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Service Card 3 -->
+                    <div class="service-card" data-tilt>
+                        <div class="service-card-glow"></div>
+                        <div class="service-card-inner">
+                            <div class="service-icon-box">
+                                <span class="service-icon">✨</span>
+                            </div>
+                            <h3 class="service-title-text">Interactive Motion</h3>
+                            <p class="service-desc-text">
+                                Elevating engagement by crafting premium, hardware-accelerated animations, micro-interactions, parallax layers, and mouse-glow behaviors.
+                            </p>
+                            <!-- Hidden details revealed on hover -->
+                            <div class="service-details-reveal">
+                                <ul class="service-details-list">
+                                    <li>Mouse-follow Physics</li>
+                                    <li>3D Tilt & Parallax</li>
+                                    <li>Micro UI Animations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: PORTFOLIO -->
+            <section id="portfolio" class="portfolio-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Featured Projects</span>
+                    <h2 class="section-title">Selected Works</h2>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/images/portfolio_1.png" alt="Sovereign App interface" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-details">
+                                    <span class="project-category">Fintech Mobile App</span>
+                                    <h3 class="project-title">Sovereign</h3>
+                                    <p class="project-desc">A premium glassmorphic mobile application tracking real-time crypto transactions and assets distribution.</p>
+                                    <div class="project-tags">
+                                        <span>UI/UX</span>
+                                        <span>Figma</span>
+                                        <span>CSS Grid</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Sovereign Live">Live Demo</a>
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Sovereign Code">Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/images/portfolio_2.png" alt="Aether AI Platform" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-details">
+                                    <span class="project-category">AI Generation Web Platform</span>
+                                    <h3 class="project-title">Aether AI</h3>
+                                    <p class="project-desc">A highly scalable web portal rendering custom AI image generations on dark gradients UI panels.</p>
+                                    <div class="project-tags">
+                                        <span>Vanilla JS</span>
+                                        <span>Node.js</span>
+                                        <span>Web API</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Aether AI Live">Live Demo</a>
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Aether AI Code">Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/images/portfolio_3.png" alt="Synapse IoT interface" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-details">
+                                    <span class="project-category">Smart Home IoT System</span>
+                                    <h3 class="project-title">Synapse</h3>
+                                    <p class="project-desc">An elegant mobile interface utilizing soft neumorphic curves and glowing toggles to command IoT systems.</p>
+                                    <div class="project-tags">
+                                        <span>Design System</span>
+                                        <span>Responsive</span>
+                                        <span>Animations</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Synapse Live">Live Demo</a>
+                                        <a href="#" class="btn btn-secondary btn-portfolio-link" aria-label="View Synapse Code">Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: STATISTICS -->
+            <section id="statistics" class="statistics-section scroll-reveal">
+                <div class="statistics-container">
+                    <!-- Stat Card 1 -->
+                    <div class="stat-card">
+                        <div class="stat-inner">
+                            <span class="stat-number" data-target="100" data-suffix="+">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Stat Card 2 -->
+                    <div class="stat-card">
+                        <div class="stat-inner">
+                            <span class="stat-number" data-target="95" data-suffix="%">0</span>
+                            <span class="stat-label">Client Satisfaction</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Stat Card 3 -->
+                    <div class="stat-card">
+                        <div class="stat-inner">
+                            <span class="stat-number" data-target="5" data-suffix="+">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 7: TESTIMONIALS -->
+            <section id="testimonials" class="testimonials-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Client Feedback</span>
+                    <h2 class="section-title">What They Say</h2>
+                </div>
+                
+                <div class="testimonials-slider-container">
+                    <div class="testimonials-slider">
+                        <div class="testimonial-track" id="testimonialTrack">
+                            <!-- Slide 1 -->
+                            <div class="testimonial-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">★★★★★</div>
+                                    <p class="testimonial-quote">
+                                        "The design is simply breathtaking. Recruiters and clients alike are wowed by the glassmorphic aesthetics and fluid animations. Absolute premium work."
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="assets/images/avatar_1.png" alt="Sarah Jenkins Avatar" class="testimonial-avatar">
+                                        <div>
+                                            <h4 class="testimonial-name">Sarah Jenkins</h4>
+                                            <p class="testimonial-role">CTO, AlphaTech</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <div class="testimonial-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">★★★★★</div>
+                                    <p class="testimonial-quote">
+                                        "Synapse's neumorphic styling feels incredibly tactile and organic. The frontend implementation is clean, lightweight, and loads instantly."
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="assets/images/avatar_2.png" alt="Alex Rivers Avatar" class="testimonial-avatar">
+                                        <div>
+                                            <h4 class="testimonial-name">Alex Rivers</h4>
+                                            <p class="testimonial-role">Creative Director, NeoDesign</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 3 -->
+                            <div class="testimonial-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-stars">★★★★★</div>
+                                    <p class="testimonial-quote">
+                                        "Extremely responsive and accessible interface. The team's attention to details, from the mouse-glow coordinates to the keyboard navigation, is elite."
+                                    </p>
+                                    <div class="testimonial-user">
+                                        <img src="assets/images/avatar_3.png" alt="Elena Rostova Avatar" class="testimonial-avatar">
+                                        <div>
+                                            <h4 class="testimonial-name">Elena Rostova</h4>
+                                            <p class="testimonial-role">Product Lead, Horizon</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Navigation dots -->
+                    <div class="slider-dots" id="sliderDots" aria-label="Slide controls">
+                        <button class="slider-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                        <button class="slider-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                        <button class="slider-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 8: FAQ -->
+            <section id="faq" class="faq-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Got Questions?</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                </div>
+                
+                <div class="faq-container">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item">
+                        <button class="faq-header" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span class="faq-question">What technologies do you use?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-body" id="faq-answer-1" aria-hidden="true">
+                            <div class="faq-content">
+                                <p>We build our core interfaces using Vanilla HTML5, CSS3 variables, and clean, modular ES6+ JavaScript. We focus on lightweight structures to ensure 99% optimization scores and rapid loading speeds.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item">
+                        <button class="faq-header" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span class="faq-question">How does the 3D tilt card performance look on mobile devices?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-body" id="faq-answer-2" aria-hidden="true">
+                            <div class="faq-content">
+                                <p>Our 3D tilt interaction is designed with high performance in mind. On mobile devices, touch listeners are optimized to avoid rendering lag, and we automatically disable tilt rotations on screens smaller than 768px to ensure battery efficiency.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item">
+                        <button class="faq-header" aria-expanded="false" aria-controls="faq-answer-3">
+                            <span class="faq-question">Is the project fully accessible for screen readers?</span>
+                            <span class="faq-icon-wrapper" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="faq-chevron">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </span>
+                        </button>
+                        <div class="faq-body" id="faq-answer-3" aria-hidden="true">
+                            <div class="faq-content">
+                                <p>Yes. The markup utilizes semantic HTML elements (button, section, main, header) and provides correct ARIA properties (aria-expanded, aria-controls, aria-hidden) to ensure screen reader tools navigate the landing page perfectly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 9: CONTACT -->
+            <section id="contact" class="contact-section scroll-reveal">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Start a Project</h2>
+                </div>
+                
+                <div class="contact-container">
+                    <!-- Left: Contact Details -->
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Let's build something epic together.</h3>
+                        <p class="contact-info-desc">
+                            Have an idea, project, or assessment you'd like to collaborate on? Fill out the form or reach out directly via details below.
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <!-- Detail item 1 -->
+                            <div class="contact-detail-item">
+                                <div class="detail-icon-box">✉</div>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p><a href="mailto:hello@nexusstudio.io" class="contact-link">hello@nexusstudio.io</a></p>
+                                </div>
+                            </div>
+                            <!-- Detail item 2 -->
+                            <div class="contact-detail-item">
+                                <div class="detail-icon-box">✆</div>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p><a href="tel:+15550199" class="contact-link">+1 (555) 0199</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Contact Form Card -->
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <input type="text" id="contactName" class="form-input" required placeholder=" ">
+                                <label for="contactName" class="form-label">Full Name</label>
+                                <span class="error-message" id="nameError">Full name is required</span>
+                            </div>
+                            
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" class="form-input" required placeholder=" ">
+                                <label for="contactEmail" class="form-label">Email Address</label>
+                                <span class="error-message" id="emailError">Enter a valid email address</span>
+                            </div>
+                            
+                            <!-- Message Field -->
+                            <div class="form-group">
+                                <textarea id="contactMessage" class="form-input form-textarea" required placeholder=" " rows="4"></textarea>
+                                <label for="contactMessage" class="form-label">Your Message</label>
+                                <span class="error-message" id="messageError">Message cannot be empty</span>
+                            </div>
+                            
+                            <!-- Form Action -->
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                Send Message
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px;">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-container">
+                <!-- Top Block -->
+                <div class="footer-top">
+                    <!-- Brand info -->
+                    <div class="footer-brand">
+                        <a href="#" class="logo footer-logo" aria-label="Nexus Home">
+                            <span class="logo-icon">▲</span>
+                            <span class="logo-text">NEXUS</span>
+                        </a>
+                        <p class="footer-brand-desc">
+                            Crafting next-generation digital interfaces using premium glassmorphism and soft neumorphism styles.
+                        </p>
+                    </div>
+                    
+                    <!-- Quick links Group 1 -->
+                    <div class="footer-links-group">
+                        <h4 class="footer-links-title">Explore</h4>
+                        <ul class="footer-links-list">
+                            <li><a href="#hero">Home</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Work</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Quick links Group 2 -->
+                    <div class="footer-links-group">
+                        <h4 class="footer-links-title">Resources</h4>
+                        <ul class="footer-links-list">
+                            <li><a href="#testimonials">Reviews</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Subscription Form -->
+                    <div class="footer-subscribe">
+                        <h4 class="footer-subscribe-title">Newsletter</h4>
+                        <p class="footer-subscribe-desc">Subscribe to stay updated with design tips.</p>
+                        <form class="subscribe-form" id="subscribeForm">
+                            <input type="email" placeholder="Email Address" required class="subscribe-input" aria-label="Newsletter Email">
+                            <button type="submit" class="subscribe-btn" aria-label="Subscribe">✓</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Bottom Divider -->
+                <div class="footer-bottom">
+                    <p class="footer-copy">&copy; 2026 Nexus Studio. All rights reserved.</p>
+                    
+                    <!-- Social icons link -->
+                    <div class="footer-socials">
+                        <a href="#" class="social-icon-link" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-link" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Trigger -->
+    <button class="back-to-top" id="backToTop" aria-label="Scroll to top" title="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Link to JavaScript -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
